@@ -81,7 +81,7 @@ Ces droits sont vérifiés par l'API, et pas seulement masqués dans l'interface
 Prérequis : Python et Node.js. Le projet a été testé sous Windows avec Python 3.14 et Node.js 20.
 
 ```bash
-git clone <adresse-du-depot>
+git clone https://github.com/esther010405/stockflow.git
 cd stockflow
 ```
 
